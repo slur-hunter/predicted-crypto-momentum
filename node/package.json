@@ -1,0 +1,11 @@
+{
+  "name": "predicted-crypto-momentum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs"
+  }
+}
